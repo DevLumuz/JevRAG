@@ -2,6 +2,8 @@
 
 *Diseño genérico, para cualquier dominio de conocimiento — leyes es el primer dominio de prueba, no una limitación del diseño.*
 
+> **Estado actual y siguiente paso:** ver [`docs/estado.md`](docs/estado.md) (documento de relevo, se actualiza en cada paso).
+
 ## Índice
 
 1. [Introducción y objetivo](#1-introducción-y-objetivo)
