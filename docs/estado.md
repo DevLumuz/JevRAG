@@ -126,6 +126,8 @@ Total ~US$0.42 de JEV (±50%). Gemini: ~US$0.13 a precio de lista, US$0 con la k
 
 ## 7. Siguientes pasos (en orden)
 
+> **Actualización 22 dic:** el [análisis crítico](analisis-critico.md) recomienda pausar esta lista y correr antes las pruebas D1–D3 (< US$1, sin JEV): un LLM pequeño y un reordenador con instrucciones leyendo los mismos 60 candidatos, y la respuesta final con un lector fijo. La lista de abajo solo sigue si el bucle sobrevive.
+
 1. **Decisión de Daniel:** ver muestras de conversaciones por tipo de usuario antes de construir, o construir directo.
 2. Construir triaje, revisión, kit y opciones A/B (TDD, sin gasto).
 3. Corrida en seco con juez falso: tokens exactos por prueba; ajustar el presupuesto.
@@ -157,3 +159,4 @@ Páginas publicadas por la sesión Jev (privadas de Daniel): Mapa de JevRAG, Evo
 ## 9. Bitácora
 
 - **2026-12-22** — Retomado desde la sesión Jev. Se leyó el final de la conversación (10–13 oct), `plan.md`, la síntesis, la arquitectura v3 y el historial de commits. Rama de trabajo `claude/project-thread-5zlv5n` creada desde `claude/nice-dirac-t9gxql`. Compila y pasan las pruebas. No se gastó JEV ni Gemini. Queda pendiente la decisión del punto 7.1.
+- **2026-12-22** — Daniel pidió, antes de construir, un análisis 100% crítico de si esto tiene futuro. Escrito en `docs/analisis-critico.md` (auditoría de métodos del repo + revisión del mercado). Veredicto: pausar el banco de conversaciones y correr primero las pruebas D1–D3. Hallazgos clave: la ganancia de H6 son ~11 preguntas de 150; el bucle sobre todo reordena lo que una búsqueda de 60 ya trae; la opción 4 (LLM) nunca se corrió; SAG2 (arXiv 2610.22588) ya publicó un bucle con JEV en MuSiQue completo. Sin gasto.
